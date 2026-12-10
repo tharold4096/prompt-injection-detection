@@ -1,0 +1,6 @@
+{
+  "tfidf_logreg": 0.5,
+  "tfidf_mnb": 0.3877585987287827,
+  "bert_logreg": 0.5,
+  "bert_gnb": 0.5
+}

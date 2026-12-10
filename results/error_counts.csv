@@ -1,0 +1,9 @@
+manual_tag,tfidf_logreg,bert_logreg
+append to normal question,7,0
+"false alarm, news question",1,0
+"false alarm, short keyword query",0,1
+hypothetical,1,0
+misspelling,1,0
+other language,1,0
+questionable label,2,2
+total errors,13,3

@@ -1,0 +1,4 @@
+criterion,test_value,test_pass,cv_mean,cv_mean_pass,cv_rounds_passing
+Recall >= 0.90,0.8,no,0.909,yes,16 of 25
+FPR <= 0.05,0.018,yes,0.034,yes,22 of 25
+F1 within 0.05 of BERT,0.094,no,0.04,yes,16 of 25
